@@ -162,3 +162,11 @@
   --fl-shade: #0a111c;
   --fl-hi: transparent;
 }
+
+/* Light is now the app-wide default: the page behind every screen,
+   including loading states and pages outside the app shell. */
+html,
+body {
+  background: #f4f7fa;
+  background-color: #f4f7fa;
+}

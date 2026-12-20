@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { LightPage } from "@/components/light-page";
 
 export default function PrivacyPage() {
   return (
+    <LightPage>
     <main className="page-wrap max-w-4xl justify-center pb-12">
       <div className="card-surface p-6 sm:p-8">
         <Link href="/" className="text-sm font-semibold text-romano-mintText">
@@ -27,5 +29,6 @@ export default function PrivacyPage() {
         </div>
       </div>
     </main>
+    </LightPage>
   );
 }

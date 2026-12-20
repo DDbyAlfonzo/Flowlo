@@ -3,8 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useParams } from "next/navigation";
-import { AmbientBackground } from "@/components/ambient-background";
-import { BrandWordmark } from "@/components/brand-wordmark";
+import { LOGO_SRC } from "@/components/redesign/icons";
 import { LoadingScreen } from "@/components/loading-screen";
 import { Reveal } from "@/components/reveal";
 import { StatusBadge } from "@/components/status-badge";
@@ -74,11 +73,12 @@ export default function TrackingPage() {
   }, [supportMessage, supportPhone]);
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[var(--ink)] text-romano-ink">
-      <AmbientBackground variant="marketing" />
+    <div className="flowlo-light relative min-h-screen overflow-hidden bg-[#f4f7fa] text-romano-ink">
       <div className="relative mx-auto flex min-h-screen w-full max-w-5xl flex-col px-5 pb-12 pt-6 sm:px-8 lg:px-10">
         <div className="flex items-center justify-between gap-4">
-          <BrandWordmark size="md" showTagline={false} />
+          <Link href="/" aria-label="FlowLo home">
+            <img src={LOGO_SRC} alt="FlowLo" width={110} height={32} />
+          </Link>
           <Link href="/login" className="secondary-button">
             Business login
           </Link>

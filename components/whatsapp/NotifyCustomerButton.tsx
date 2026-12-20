@@ -7,10 +7,9 @@
    Mount on the order/delivery detail view. If the order has no
    customer phone, the button renders disabled with a hint. */
 
-import { Inter } from "next/font/google";
 import styles from "./whatsapp.module.css";
+import { legacyBodyFont as body } from "@/components/fonts/local";
 
-const body = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-body" });
 
 export type NotifyStage =
   | "pending"
