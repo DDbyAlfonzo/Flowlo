@@ -11,11 +11,9 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { Space_Grotesk, Inter } from "next/font/google";
 import styles from "./stock.module.css";
+import { legacyDisplayFont as display, legacyBodyFont as body } from "@/components/fonts/local";
 
-const display = Space_Grotesk({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-display" });
-const body = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-body" });
 
 export type Product = {
   id: string;
