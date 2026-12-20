@@ -1,20 +1,10 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { Inter, Space_Grotesk } from "next/font/google";
 import styles from "./auth.module.css";
+import { legacyDisplayFont as display, legacyBodyFont as body } from "@/components/fonts/local";
 
-const display = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-display",
-});
 
-const body = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-body",
-});
 
 type AuthShellProps = {
   ariaLabel: string;
