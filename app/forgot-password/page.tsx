@@ -1,12 +1,12 @@
 "use client";
 
 import { sendPasswordResetEmail } from "firebase/auth";
-import ForgotPasswordScreen from "@/components/auth/ForgotPasswordScreen";
+import ForgotPasswordScreenV3 from "@/components/redesign/ForgotPasswordScreenV3";
 import { auth } from "@/lib/firebase";
 
 export default function ForgotPasswordPage() {
   return (
-    <ForgotPasswordScreen
+    <ForgotPasswordScreenV3
       onSendReset={(email) => sendPasswordResetEmail(auth, email)}
     />
   );

@@ -452,3 +452,20 @@
     padding: 14px 0 6px;
   }
 }
+
+.ok {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0 0 16px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: rgba(0, 149, 122, 0.1);
+  color: #00624f;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.ok strong {
+  font-weight: 600;
+  color: #0a111c;
+}
